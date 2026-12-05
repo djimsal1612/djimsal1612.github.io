@@ -25,11 +25,9 @@ Visit [RUST WIKI](https://djimsal1612.github.io/).
 
 ## Credits
 
-- **Information:** [Rust Wiki on Fandom](https://rust.fandom.com/wiki/Rust_Wiki), credited in the website footer and linked through the Learn More menu.
+- **More Information:** [Rust Wiki on Fandom](https://rust.fandom.com/wiki/Rust_Wiki)
 - **Gameplay image (`images/rustgameplay.jpg`):** [Shockbyte image source](https://storyblok.shockbyte.com/f/296405/2250x1180/4fe0960b32/what-is-rust-4.png).
 - **Base image (`images/rustbase.jpg`):** [Shockbyte image source](https://storyblok.shockbyte.com/f/296405/936x610/b3c5de2e4f/rust-building-5.png).
 - **Monuments image (`images/rustmonuments.jpg`):** [TheGamer image source](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2021/04/Rust-10-Most-Dangerous-Monuments-To-Visit.jpg?q=50&fit=crop&w=1600&h=900&dpr=1.5).
-- **External font resource:** [Google Fonts](https://fonts.google.com/), requested by the HTML stylesheets.
-- **Game:** Rust is developed by [Facepunch Studios](https://facepunch.com/). This fan website is not an official Facepunch website.
-
-The image sources above are the ones credited in the existing website. Their specific reuse licences or permissions are not recorded in the project and still need to be confirmed with the original sources. Attribution alone does not establish permission to reuse an image.
+- **External font resource:** [Google Fonts](https://fonts.google.com/)
+- **Game:** Rust is developed by [Facepunch Studios](https://facepunch.com/).
